@@ -1,0 +1,48 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --brand-50: #f8fafc;
+    --brand-100: #eef2ff;
+    --brand-500: #6366f1;
+    --brand-600: #4f46e5;
+    --muted: #6b7280;
+    --card-bg: rgba(255, 255, 255, 0.85);
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-gradient-to-b from-white to-gray-50 text-gray-900 antialiased;
+    background-color: var(--brand-50);
+  }
+}
+
+@layer components {
+  /* Smooth transitions */
+  .transition-smooth {
+    @apply transition-all duration-300 ease-in-out;
+  }
+
+  /* Link hover effect */
+  .link-hover {
+    @apply transition-colors hover:text-blue-600;
+  }
+
+  /* Container for pages */
+  .page-container {
+    @apply mx-auto max-w-7xl px-6 sm:px-8;
+  }
+
+  /* Card base */
+  .card-base {
+    @apply rounded-2xl bg-white/60 backdrop-blur-sm border border-gray-100 shadow-md;
+  }
+
+  /* Muted text */
+  .text-muted {
+    color: var(--muted);
+  }
+}
